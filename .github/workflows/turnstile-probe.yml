@@ -14,7 +14,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq xvfb
-          pip install -q playwright
+          pip install -q playwright requests
           python -m playwright install --with-deps chromium
       - name: Run Turnstile probe
         run: xvfb-run -a python turnstile_probe.py
